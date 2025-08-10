@@ -1,0 +1,9 @@
+{
+  "Records": [
+    {
+      "messageId": "test-message-123",
+      "receiptHandle": "test-handle",
+      "body": "{\"eventInfo\":{\"account\":\"000000000000\",\"detailType\":\"Glue Data Catalog Table State Change\",\"region\":\"us-east-1\",\"source\":\"aws.glue\",\"timestamp\":\"2025-08-09T23:45:00Z\"},\"glueInfo\":{\"changeType\":\"PartitionCreated\",\"database\":\"test_event_database\",\"partition\":[\"year=2025\",\"month=12\"],\"table\":\"test_event_table\"},\"processedAt\":\"2025-08-09T23:45:01Z\"}"
+    }
+  ]
+}

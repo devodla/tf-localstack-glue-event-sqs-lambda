@@ -1,0 +1,9 @@
+[
+  {
+    "Source": "aws.glue",
+    "DetailType": "Glue Data Catalog Table State Change",
+    "Detail": "{\"databaseName\": \"test_event_database\", \"tableName\": \"test_event_table\", \"partitionColumns\": [\"year=2025\", \"month=12\"], \"typeOfChange\": \"PartitionCreated\"}",
+    "Resources": [],
+    "Time": "2025-08-09T23:45:00Z"
+  }
+]

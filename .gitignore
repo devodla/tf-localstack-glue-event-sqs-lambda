@@ -1,0 +1,131 @@
+# ==============================================================================
+# TERRAFORM GITIGNORE
+# ==============================================================================
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform variable files
+*.tfvars
+!terraform.tfvars.example
+
+# Terraform plan files
+*.tfplan
+
+# Terraform crash log files
+crash.log
+crash.*.log
+
+# Terraform CLI configuration files
+.terraformrc
+terraform.rc
+
+# Terraform directories
+.terraform/
+.terraform.lock.hcl
+
+# ==============================================================================
+# LAMBDA DEPLOYMENT ARTIFACTS
+# ==============================================================================
+
+# Lambda deployment package
+lambda-deployment.zip
+*.zip
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# ==============================================================================
+# LOCALSTACK & TESTING
+# ==============================================================================
+
+# LocalStack volumes
+.localstack/
+localstack/
+
+# Test outputs
+response.json
+test-output.json
+
+# Logs
+*.log
+
+# ==============================================================================
+# OS & EDITOR FILES
+# ==============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# TEMPORARY FILES
+# ==============================================================================
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Archive files
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# ==============================================================================
+# SECRETS & CREDENTIALS
+# ==============================================================================
+
+# AWS credentials (should never be in repo)
+.aws/
+aws-credentials.json
+credentials.json
+
+# Environment files with secrets
+.env
+.env.local
+.env.production
+
+# SSH keys
+id_rsa
+id_rsa.pub
+*.pem
+*.key
+
+# Certificate files
+*.crt
+*.cert
+*.ca-bundle

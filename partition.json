@@ -1,0 +1,22 @@
+{
+    "Values": ["2025", "12"],
+    "StorageDescriptor": {
+        "Location": "s3://glue-event-processor-glue-data-9751xwxg/sales-data/year=2025/month=12/",
+        "InputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetInputFormat",
+        "OutputFormat": "org.apache.hadoop.hive.ql.io.parquet.MapredParquetOutputFormat",
+        "SerdeInfo": {
+            "SerializationLibrary": "org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe",
+            "Parameters": {
+                "serialization.format": "1"
+            }
+        },
+        "Columns": [
+            {"Name": "transaction_id", "Type": "bigint"},
+            {"Name": "customer_id", "Type": "string"},
+            {"Name": "product_name", "Type": "string"},
+            {"Name": "amount", "Type": "decimal(10,2)"},
+            {"Name": "transaction_date", "Type": "date"},
+            {"Name": "region", "Type": "string"}
+        ]
+    }
+}
