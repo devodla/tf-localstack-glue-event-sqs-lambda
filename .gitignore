@@ -7,9 +7,9 @@
 *.tfstate.*
 *.tfstate.backup
 
-# Terraform variable files
-*.tfvars
-!terraform.tfvars.example
+# # Terraform variable files
+# *.tfvars
+# !terraform.tfvars.example
 
 # Terraform plan files
 *.tfplan
@@ -49,7 +49,7 @@ __pycache__/
 localstack/
 
 # Test outputs
-response.json
+# response.json
 test-output.json
 
 # Logs
